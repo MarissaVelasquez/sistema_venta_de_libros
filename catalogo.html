@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogo - Booktoker</title>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <style>
+        .menu-btn { margin: 5px; font-weight: bold; padding: 8px 16px; }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="w3-light-grey">
+<header class="w3-container w3-deep-purple w3-padding">
+    <div class="header-content">
+        <div class="w3-left">
+            <span class="w3-text-white w3-xlarge">Booktoker / </span>
+            <span class="w3-large w3-text-white"><b>CATÁLOGO</b></span>
+        </div>
+        
+        <div class="w3-right">
+            <a href="index.html" class="w3-button w3-round-xlarge menu-btn w3-white w3-text-black">Inicio</a>
+            <a href="catalogo.html" class="w3-button w3-round-xlarge menu-btn w3-white w3-text-black"><b>Catálogo</b></a>
+            <a href="carrito.html" class="w3-button w3-round-xlarge menu-btn w3-white w3-text-black">Carrito</a>
+            <a href="mi_cuenta.html" class="w3-button w3-round-xlarge menu-btn w3-white w3-text-black">Mi Cuenta</a>
+            <a href="checkout.html" class="w3-button w3-round-xlarge menu-btn w3-white w3-text-black">Pagar</a>
+            <a href="detalle_libro.html" class="w3-button w3-round-xlarge menu-btn w3-white w3-text-black">Detalle</a>
+        </div>
+    </div>
+</header>
+
+<div class="w3-row w3-container w3-margin-top">
+    
+    <div class="w3-col l3 m4 w3-container">
+        <div class="w3-card-4 w3-deep-purple w3-padding w3-text-white">
+            <h4 class="w3-border-bottom w3-padding-small">Filtros (Sidebar)</h4>
+            <p>Espacio para checkboxes y sliders.</p>
+            <button class="w3-button w3-blue w3-block w3-margin-top">Aplicar Filtros</button>
+        </div>
+    </div>
+    
+    <div class="w3-col l9 m8 w3-container">
+        <h3 class="w3-center w3-blue w3-round w3-padding-small w3-text-white">Resultados de Búsqueda</h3>
+        
+        <table class="w3-table w3-bordered w3-centered w3-white w3-card-4">
+            <tr class="w3-deep-purple w3-text-white">
+                <th>Portada</th>
+                <th>Título y Autor</th>
+                <th>Precio</th>
+                <th>Acción</th>
+            </tr>
+            <tr>
+                <td>[Img]</td>
+                <td>Título Libro 1</td>
+                <td>$MXN</td>
+                <td>[Botón]</td>
+            </tr>
+            <tr>
+                <td>[Img]</td>
+                <td>Título Libro 2</td>
+                <td>$MXN</td>
+                <td>[Botón]</td>
+            </tr>
+        </table>
+        
+        <div class="w3-center w3-margin-top">
+             <div class="w3-bar w3-border w3-round">
+                <a href="#" class="w3-bar-item w3-button">&laquo;</a>
+                <a href="#" class="w3-bar-item w3-button w3-deep-purple w3-text-white">1</a>
+                <a href="#" class="w3-bar-item w3-button">2</a>
+                <a href="#" class="w3-bar-item w3-button">&raquo;</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="w3-container w3-deep-purple w3-padding w3-margin-top w3-center">
+    <p class="w3-text-white w3-small">© Booktoker 2025. Todos los derechos reservados.</p>
+</footer>
+    
+</body>
+</html>

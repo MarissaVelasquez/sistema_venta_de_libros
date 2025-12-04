@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - Booktoker</title>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <style>
+        .menu-btn { margin: 5px; font-weight: bold; padding: 8px 16px; }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="w3-light-grey">
+<header class="w3-container w3-deep-purple w3-padding">
+    <div class="header-content">
+        <div class="w3-left">
+            <span class="w3-text-white w3-xlarge">Booktoker / </span>
+            <span class="w3-large w3-text-white"><b>CARRITO DE COMPRAS</b></span>
+        </div>
+
+        <div class="w3-right">
+            <a href="index.html" class="w3-button w3-round-xlarge menu-btn w3-white w3-text-black">Inicio</a>
+            <a href="catalogo.html" class="w3-button w3-round-xlarge menu-btn w3-white w3-text-black">Catálogo</a>
+            <a href="carrito.html" class="w3-button w3-round-xlarge menu-btn w3-white w3-text-black"><b>Carrito</b></a>
+            <a href="mi_cuenta.html" class="w3-button w3-round-xlarge menu-btn w3-white w3-text-black">Mi Cuenta</a>
+            <a href="checkout.html" class="w3-button w3-round-xlarge menu-btn w3-white w3-text-black">Pagar</a>
+            <a href="detalle_libro.html" class="w3-button w3-round-xlarge menu-btn w3-white w3-text-black">Detalle</a>
+        </div>
+    </div>
+</header>
+
+<div class="w3-container w3-margin-top w3-white w3-padding w3-card-4">
+    <div class="w3-row-padding">
+        
+        <div class="w3-col l8">
+            <h3 class="w3-blue w3-padding-small w3-round w3-text-white">Productos Seleccionados</h3>
+            
+            <table class="w3-table w3-bordered w3-centered w3-margin-top w3-card-2">
+                <tr class="w3-deep-purple w3-text-white">
+                    <th>Producto</th>
+                    <th>Precio Unit.</th>
+                    <th>Cantidad</th>
+                    <th>Subtotal</th>
+                    <th>Acción</th>
+                </tr>
+                <tr>
+                    <td>[Libro 1]</td>
+                    <td>$MXN</td>
+                    <td>[Input]</td>
+                    <td>$MXN</td>
+                    <td>[Botón]</td>
+                </tr>
+                <tr>
+                    <td>[Libro 2]</td>
+                    <td>$MXN</td>
+                    <td>[Input]</td>
+                    <td>$MXN</td>
+                    <td>[Botón]</td>
+                </tr>
+                <tr>
+                    <td colspan="5" class="w3-right-align w3-large w3-text-deep-purple">Subtotal Estimado: $MXN</td>
+                </tr>
+            </table>
+        </div>
+        
+        <div class="w3-col l4">
+            <div class="w3-card-2 w3-light-grey w3-padding w3-margin-top">
+                <h4>Resumen del Pedido</h4>
+                <p>Subtotal: [Dato]</p>
+                <p>Costo de Envío: [Dato]</p>
+                <p class="w3-large w3-border-top w3-padding-top">TOTAL: $XX MXN</p>
+                
+                <label>Cupón de Descuento:</label>
+                <input type="text" class="w3-input w3-border w3-margin-bottom">
+                
+                <a href="checkout.html" class="w3-button w3-xlarge w3-deep-purple w3-block w3-margin-top">💳 [BOTÓN PAGAR]</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="w3-container w3-deep-purple w3-padding w3-margin-top w3-center">
+    <p class="w3-text-white w3-small">© Booktoker 2025. Todos los derechos reservados.</p>
+</footer>
+    
+</body>
+</html>
